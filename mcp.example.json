@@ -1,0 +1,1 @@
+{"mcpServers":{"sales-ops":{"command":"python","args":["-B","/absolute/path/to/global-sales-ops-copilot/server.py"]}}}
